@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau complexe a priori accessible</title>
+  </head>
+  
+
+  <body>
+    <table>
+      <caption>
+        Budget comparé entre La Comté et le Mordor
+        <span class="visually-hidden">
+          - Le tableau compare les sommes dépensées en moyenne par un hobbit et un orc, en pièces d'or, et en pourcentage relatif à leur budget total
+        </span>
+      </caption>
+      
+      <tr>
+        <td rowspan="2"></td>
+        <th colspan="2" id="hob">Hobbit</th>
+        <th colspan="2" id="orc">Orc</th>
+      </tr>
+      
+      <tr>
+        <th id="po-hob">P.O.</th>
+        <th id="pct-hob">%</th>
+        <th id="po-orc">P.O.</th>
+        <th id="pct-orc">%</th>
+      </tr>
+      
+      <tr>
+        <th id="total">Budget total</th>
+        <td headers="hob total po-hob">500</td>
+        <td headers="hob total pct-hob">100,0</td>
+        <td headers="orc total po-orc">40</td>
+        <td headers="orc total pct-orc">100,0</td>
+      </tr>
+      
+      <tr>
+        <th id="miam">Nourriture</th>
+        <td headers="hob miam po-hob">300</td>
+        <td headers="hob miam pct-hob">60,0</td>
+        <td headers="orc miam po-orc">5</td>
+        <td headers="orc miam pct-orc">12,5</td>
+      </tr>
+      
+      <tr>
+        <th id="house">Logement</th>
+        <td headers="hob house po-hob">195</td>
+        <td headers="hob house pct-hob">39,0</td>
+        <td headers="orc house po-orc">10</td>
+        <td headers="orc house pct-orc">25,0</td>
+      </tr>
+    
+      <tr>
+        <th id="weapons">Équipement militaire</th>
+        <td headers="hob weapons po-hob">5</td>
+        <td headers="hob weapons pct-hob">1</td>
+        <td headers="orc weapons po-orc">25</td>
+        <td headers="orc weapons pct-orc">62,5</td>
+      </tr>
+    </table>
+  </body>
+</html>
