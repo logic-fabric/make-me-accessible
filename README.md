@@ -1,2 +1,3 @@
-# make-me-accessible
-Training project about web accessibility - Nov 2026
+# Make me accessible - Nov 2026
+
+Training miscellaneous about web accessibility.
